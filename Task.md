@@ -9,6 +9,7 @@ then pulled from various databases/services to aggregate data. The result is the
 the client.
 
 **EG Response:**
+
 {&quot;error&quot;: false, &quot;message&quot;: &quot;&quot;, data: [&quot;Google Analytics&quot; : 150, &quot;Positive Guys&quot;: 5000]}
 
 **Development Requirements**
